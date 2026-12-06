@@ -1,0 +1,8 @@
+{
+  "name": "Security+ Prep",
+  "description": "Mobile-first CompTIA Security+ (SY0-701 & SY0-801) exam preparation app with scenario practice quizzes, domain analytics, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

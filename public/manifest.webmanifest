@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "Security+ Prep",
+  "short_name": "Security+",
+  "description": "Mobile-first CompTIA Security+ (SY0-701 & SY0-801) exam preparation app with scenario practice quizzes, domain analytics, and progress tracking.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#DC2626",
+  "background_color": "#FFF8F8",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
